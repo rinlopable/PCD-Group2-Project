@@ -91,6 +91,13 @@ The system is intended to support inspection decisions rather than automatically
 | 4 | Harsha Danendra Priotomo |
 | 5 | Ni Wayan Regina Raytana Putri |
 
+
+## Google Drive
+
+All project materials, including the implementation notebook, final report, presentation slides, and recorded presentation, are also available on Google Drive.
+
+[![Google Drive](https://img.shields.io/badge/Google_Drive-Project_Files-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1IVvdXqTpbuNlqmXC3QX2rq5hxdzA3lD1?usp=drive_link)
+
 ## Academic Context
 
 Developed as a group final project for the Digital Image Processing (PCD) course at the Department of Computer Science and Electronics, Faculty of Mathematics and Natural Sciences, Universitas Gadjah Mada.
