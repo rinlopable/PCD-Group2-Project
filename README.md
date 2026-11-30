@@ -63,7 +63,7 @@ The system is intended to support inspection decisions rather than automatically
 | [Project Proposal](<Digital Image Processing(PCD)_Proposal_Group2.pdf>) | Initial problem formulation and proposed methodology |
 | [Jupyter Notebook](<illegal_parking_detection_v2.ipynb>) | Final project implementation |
 | [IEEE Final Report](<PCD_FinPro_Group2_IEEE.pdf>) | Methodology, experiments, results, and discussion |
-| [Presentation Slides](<PCD_Group2_Presentation.pptx.pdf>) | Final project presentation |
+| [Presentation Slides](<PCD_Group2_Presentation.pdf>) | Final project presentation |
 | [Video Presentation](<video presentation.mp4>) | Recorded group presentation |
 
 ## How to Run
